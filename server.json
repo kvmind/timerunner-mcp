@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kvmind/timerunner",
+  "title": "TimeRunner",
+  "description": "Mac time tracker: timers, time records, tasks, invoices, goals, reminders, focus timer",
+  "version": "1.4.0",
+  "websiteUrl": "https://kvmind.github.io/timerunner/mcp.html",
+  "repository": {
+    "url": "https://github.com/kvmind/timerunner-mcp",
+    "source": "github"
+  }
+}

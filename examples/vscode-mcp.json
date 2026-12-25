@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "timerunner": {
+      "type": "stdio",
+      "command": "/Applications/TimeRunner.app/Contents/MacOS/TimeRunner",
+      "args": [
+        "--mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "timerunner": {
+      "command": "/Applications/TimeRunner.app/Contents/MacOS/TimeRunner",
+      "args": [
+        "--mcp"
+      ]
+    }
+  }
+}
