@@ -1,6 +1,7 @@
 # TimeRunner MCP server
 
 [![TimeRunner on the Mac App Store](https://kvmind.github.io/timerunner/badges/en.svg)](https://apps.apple.com/app/id6834576295)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/kvmind/timerunner-mcp)
 
 **TimeRunner** is a time tracker for the Mac — timers, time records, clients, projects, tasks, PDF invoices,
 goals, reminders and a Pomodoro focus timer — with an **MCP server built into the app**. Switch it on and
